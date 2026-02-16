@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>KRCT College</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Navigation -->
+<nav>
+    <h2>Greenfield College</h2>
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#departments">Departments</a></li>
+        <li><a href="#admissions">Admissions</a></li>
+        <li><a href="#faculty">Faculty</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<!-- Home -->
+<section id="home">
+    <div class="overlay">
+        <h1>Welcome to KRCT College</h1>
+        <p>Empowering Education for a Better Future</p>
+    </div>
+</section>
+
+<!-- Notice Board -->
+<section class="notice-board">
+    <h2>Notice Board</h2>
+    <ul>
+        <li>📢 Admissions Open for 2026-27</li>
+        <li>📅 Annual Cultural Fest - March 25</li>
+        <li>🎓 Scholarship Applications Available</li>
+    </ul>
+</section>
+
+<!-- Departments -->
+<section id="departments" class="section">
+    <h2>Departments</h2>
+
+    <div class="tabs">
+        <button class="tab-btn active" onclick="showDept('cs')">Computer Science</button>
+        <button class="tab-btn" onclick="showDept('commerce')">Commerce</button>
+        <button class="tab-btn" onclick="showDept('arts')">Arts</button>
+    </div>
+
+    <div id="cs" class="tab-content active">
+        <p>Offers B.Sc, M.Sc in Computer Science, AI, Data Science.</p>
+    </div>
+
+    <div id="commerce" class="tab-content">
+        <p>Offers B.Com, M.Com with Finance & Accounting specializations.</p>
+    </div>
+
+    <div id="arts" class="tab-content">
+        <p>Offers BA in English, History, Sociology.</p>
+    </div>
+</section>
+
+<!-- Admissions -->
+<section id="admissions" class="section dark-section">
+    <h2>Admission Inquiry</h2>
+    <form id="admissionForm">
+        <input type="text" placeholder="Full Name" required>
+        <input type="email" placeholder="Email" required>
+        <input type="text" placeholder="Course Interested In" required>
+        <button type="submit">Submit Inquiry</button>
+    </form>
+</section>
+
+<!-- Faculty -->
+<section id="faculty" class="section">
+    <h2>Our Faculty</h2>
+    <div class="faculty-container">
+        <div class="faculty-card">
+            <h3>Dr. Anitha Rao</h3>
+            <p>Professor - Computer Science</p>
+        </div>
+        <div class="faculty-card">
+            <h3>Mr. Rajesh Kumar</h3>
+            <p>Associate Professor - Commerce</p>
+        </div>
+        <div class="faculty-card">
+            <h3>Dr. Meena Joseph</h3>
+            <p>Professor - Arts</p>
+        </div>
+    </div>
+</section>
+
+<!-- Gallery -->
+<section id="gallery" class="section dark-section">
+    <h2>Campus Gallery</h2>
+    <div class="carousel">
+        <img id="carouselImage" src="https://images.unsplash.com/photo-1588072432836-e10032774350" alt="College Image">
+        <div class="carousel-buttons">
+            <button onclick="prevImage()">❮</button>
+            <button onclick="nextImage()">❯</button>
+        </div>
+    </div>
+</section>
+
+<!-- Contact -->
+<section id="contact" class="section contact-section">
+    <h2>Contact Us</h2>
+    <p>Email: info@greenfieldcollege.edu</p>
+    <p>Phone: +91 9876543210</p>
+    <p>Address: Chennai, Tamil Nadu</p>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
